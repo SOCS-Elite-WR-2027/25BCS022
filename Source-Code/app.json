@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "SkillStreak",
+    "slug": "SkillStreak",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "SkillStreak uses the camera so you can capture photos and videos of your creative practice sessions.",
+        "NSPhotoLibraryUsageDescription": "SkillStreak accesses your photo library so you can attach drawing, photography, and practice video samples.",
+        "NSMicrophoneUsageDescription": "SkillStreak uses the microphone when recording practice videos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F6F2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow SkillStreak to access your photos to attach drawing and photography practice samples.",
+          "cameraPermission": "Allow SkillStreak to use the camera to capture creative practice photos and videos."
+        }
+      ],
+      "expo-audio",
+      "expo-video"
+    ]
+  }
+}
